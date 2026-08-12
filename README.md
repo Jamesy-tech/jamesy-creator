@@ -1,5 +1,5 @@
 # Jamesy Creator
-This is my second favourite project I have ever coded. The idea of this website was to let anyone create anything, with no limitations. I hope to continue updating it and make it better and better! 😄
+This was one of my first & best projects I made when I started coding, it was designed to help users create & design all kinds of things for any use.
 
 You’re welcome to look at the code, but please don’t copy or use it in your own projects.
 
