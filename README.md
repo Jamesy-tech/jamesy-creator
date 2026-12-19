@@ -4,4 +4,4 @@ This was one of my first & best projects I made when I started coding, it was de
 
 You’re welcome to look at the code, but please don’t copy or use it in your own projects.
 
-Made by JamesyDeveloper (@Jamesy-tech on GitHub)
+Made by Jamesy (@Jamesy-tech on GitHub)
